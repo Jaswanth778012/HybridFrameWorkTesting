@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+
+	<listeners>
+		<listener class-name="com.kodnest.utilities.ExtentReportUtility.java"/>
+	</listeners>
+	
+  <test thread-count="5" name="Test1">
+  
+  <parameter name="browser" value="chrome"/>
+  
+  <groups>
+
+            <run>
+
+                <include name="master"/>
+
+            </run>
+
+  </groups>
+  
+  <classes>
+
+            <class name=
+            "com.kodnest.testCases.AccountRegistrationTest"/>
+
+            <class name=
+            "com.kodnest.testCases.LoginTest"/>
+
+            <class name=
+            "com.kodnest.testCases.LoginDataDrivenTest"/>
+
+   </classes>
+  
+  
+  </test> <!-- Test -->
+   <test name="SanityTests">
+
+        <groups>
+
+            <run>
+
+                <include name="sanity"/>
+
+            </run>
+
+        </groups>
+
+        <classes>
+
+            <class name=
+            "com.kodnest.testCases.AccountRegistrationTest"/>
+
+            <class name=
+            "com.kodnest.testCases.LoginTest"/>
+
+            <class name=
+            "com.kodnest.testCases.LoginDataDrivenTest"/>
+
+        </classes>
+
+    </test>
+</suite> <!-- Suite -->
