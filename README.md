@@ -39,7 +39,7 @@ https://tutorialsninja.com/demo/index.php?route=common/home
 # 📁 Project Structure
 
 ```text
-TutotalNinja
+HDFTestingProject
 │
 ├── src/test/java
 │   │
