@@ -31,11 +31,11 @@ public class AccountRegistrationTest extends BaseClass{
 		rp.setFirstName("John");
 		rp.setLastName("Doe");
 		
-		rp.setEmail(randomString() + "@gmail.com");
+		rp.setEmail(randomString()+"@gmail.com");
 		rp.setPhone(randomNumber());
 		
-		rp.setPassword("John@20");
-		rp.setConfirmPassword("John@20");
+		rp.setPassword("test@123");
+		rp.setConfirmPassword("test@123");
 		
 		rp.setPrivacy();
 		rp.clickContinue();

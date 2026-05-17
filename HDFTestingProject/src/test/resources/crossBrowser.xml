@@ -7,7 +7,7 @@
     <listeners>
 
         <listener class-name=
-        "com.kodnest.utilities.ExtentReportUtility.java"/>
+        "com.kodnest.utilities.ExtentReportUtility"/>
 
     </listeners>
 

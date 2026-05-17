@@ -54,7 +54,7 @@ public class ExtentReportUtility implements ITestListener{
     	
     	try 
     	{
-    		String imgPath = new BaseClass().captureScreenshot(result.getName());
+    		String imgPath = BaseClass.captureScreenshot(result.getName());
     		
     		test.addScreenCaptureFromPath(imgPath);
     	}

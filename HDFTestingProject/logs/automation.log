@@ -1,0 +1,58 @@
+2026-05-17 16:24:06                     INFO  com.kodnest.testCases.AccountRegistrationTest - Browser Launched
+2026-05-17 16:24:06                     INFO  com.kodnest.testCases.AccountRegistrationTest - Starting Account Registration Test 
+2026-05-17 16:24:06                     INFO  com.kodnest.testCases.AccountRegistrationTest - Clicking on My Account
+2026-05-17 16:24:06                     INFO  com.kodnest.testCases.AccountRegistrationTest - Clicking on Register
+2026-05-17 16:24:07                     INFO  com.kodnest.testCases.AccountRegistrationTest - Providing Details
+2026-05-17 16:24:08                     INFO  com.kodnest.testCases.AccountRegistrationTest - Validating the results
+2026-05-17 16:24:18                     INFO  com.kodnest.testCases.AccountRegistrationTest - Browser and session closed
+2026-05-17 16:24:20                     INFO  com.kodnest.testCases.LoginTest - Browser Launched
+2026-05-17 16:24:20                     INFO  com.kodnest.testCases.LoginTest - Starting Login Test
+2026-05-17 16:24:21                     INFO  com.kodnest.testCases.LoginTest - Navigated to Login Page
+2026-05-17 16:24:22                     INFO  com.kodnest.testCases.LoginTest - Browser and session closed
+2026-05-17 16:24:23                     INFO  com.kodnest.testCases.LoginDataDrivenTest - Browser Launched
+2026-05-17 16:24:25                     INFO  com.kodnest.testCases.LoginDataDrivenTest - Starting DDT Login Test
+2026-05-17 16:24:28                     INFO  com.kodnest.testCases.LoginDataDrivenTest - Starting DDT Login Test
+2026-05-17 16:24:42                     INFO  com.kodnest.testCases.LoginDataDrivenTest - Browser and session closed
+2026-05-17 16:26:05                     INFO  com.kodnest.testCases.AccountRegistrationTest - Browser Launched
+2026-05-17 16:26:05                     INFO  com.kodnest.testCases.AccountRegistrationTest - Starting Account Registration Test 
+2026-05-17 16:26:05                     INFO  com.kodnest.testCases.AccountRegistrationTest - Clicking on My Account
+2026-05-17 16:26:05                     INFO  com.kodnest.testCases.AccountRegistrationTest - Clicking on Register
+2026-05-17 16:26:06                     INFO  com.kodnest.testCases.AccountRegistrationTest - Providing Details
+2026-05-17 16:26:09                     INFO  com.kodnest.testCases.AccountRegistrationTest - Validating the results
+2026-05-17 16:26:09                     INFO  com.kodnest.testCases.AccountRegistrationTest - Test Passed
+2026-05-17 16:26:09                     INFO  com.kodnest.testCases.AccountRegistrationTest - Browser and session closed
+2026-05-17 16:26:11                     INFO  com.kodnest.testCases.LoginTest - Browser Launched
+2026-05-17 16:26:11                     INFO  com.kodnest.testCases.LoginTest - Starting Login Test
+2026-05-17 16:26:12                     INFO  com.kodnest.testCases.LoginTest - Navigated to Login Page
+2026-05-17 16:26:13                     INFO  com.kodnest.testCases.LoginTest - Browser and session closed
+2026-05-17 16:26:14                     INFO  com.kodnest.testCases.LoginDataDrivenTest - Browser Launched
+2026-05-17 16:26:16                     INFO  com.kodnest.testCases.LoginDataDrivenTest - Starting DDT Login Test
+2026-05-17 16:26:18                     INFO  com.kodnest.testCases.LoginDataDrivenTest - DDT Login Test Completed
+2026-05-17 16:26:18                     INFO  com.kodnest.testCases.LoginDataDrivenTest - Starting DDT Login Test
+2026-05-17 16:26:40                     INFO  com.kodnest.testCases.LoginDataDrivenTest - Browser and session closed
+2026-05-17 16:28:37                     INFO  com.kodnest.testCases.AccountRegistrationTest - Browser Launched
+2026-05-17 16:28:37                     INFO  com.kodnest.testCases.AccountRegistrationTest - Starting Account Registration Test 
+2026-05-17 16:28:37                     INFO  com.kodnest.testCases.AccountRegistrationTest - Clicking on My Account
+2026-05-17 16:28:37                     INFO  com.kodnest.testCases.AccountRegistrationTest - Clicking on Register
+2026-05-17 16:28:37                     INFO  com.kodnest.testCases.AccountRegistrationTest - Providing Details
+2026-05-17 16:28:38                     INFO  com.kodnest.testCases.AccountRegistrationTest - Validating the results
+2026-05-17 16:28:40                     INFO  com.kodnest.testCases.AccountRegistrationTest - Test Passed
+2026-05-17 16:28:40                     INFO  com.kodnest.testCases.AccountRegistrationTest - Browser and session closed
+2026-05-17 16:29:28                     INFO  com.kodnest.testCases.LoginTest - Browser Launched
+2026-05-17 16:29:28                     INFO  com.kodnest.testCases.LoginTest - Starting Login Test
+2026-05-17 16:29:29                     INFO  com.kodnest.testCases.LoginTest - Navigated to Login Page
+2026-05-17 16:29:29                     INFO  com.kodnest.testCases.LoginTest - Browser Launched
+2026-05-17 16:29:49                     INFO  com.kodnest.testCases.LoginTest - Starting Login Test
+2026-05-17 16:29:50                     INFO  com.kodnest.testCases.LoginTest - Browser and session closed
+2026-05-17 16:29:50                     INFO  com.kodnest.testCases.LoginTest - Browser and session closed
+2026-05-17 16:31:19                     INFO  com.kodnest.testCases.LoginTest - Browser Launched
+2026-05-17 16:31:19                     INFO  com.kodnest.testCases.LoginTest - Browser Launched
+2026-05-17 16:31:19                     INFO  com.kodnest.testCases.LoginTest - Starting Login Test
+2026-05-17 16:31:19                     INFO  com.kodnest.testCases.LoginTest - Starting Login Test
+2026-05-17 16:31:24                     INFO  com.kodnest.testCases.LoginTest - Navigated to Login Page
+2026-05-17 16:31:25                     INFO  com.kodnest.testCases.LoginTest - Browser and session closed
+2026-05-17 16:33:24                     INFO  com.kodnest.testCases.LoginTest - Browser Launched
+2026-05-17 16:33:24                     INFO  com.kodnest.testCases.LoginTest - Browser Launched
+2026-05-17 16:33:24                     INFO  com.kodnest.testCases.LoginTest - Starting Login Test
+2026-05-17 16:33:24                     INFO  com.kodnest.testCases.LoginTest - Starting Login Test
+2026-05-17 16:34:06                     INFO  com.kodnest.testCases.LoginTest - Browser and session closed

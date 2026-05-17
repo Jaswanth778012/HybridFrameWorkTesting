@@ -24,7 +24,7 @@ public class RegistrationPage extends BasePage {
 	
 	By privacy = By.xpath("//input[@name='agree']");
 	
-	By continueBtn = By.xpath("//a[normalize-space()='Continue']");
+	By continueBtn = By.xpath("//input[@value='Continue']");
 	
 	By message = By.xpath("//h1[normalize-space()='Your Account Has Been Created!']");
 	

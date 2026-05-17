@@ -23,7 +23,7 @@ import org.testng.annotations.Parameters;
 
 public class BaseClass {
 	
-	public WebDriver driver;
+	public static WebDriver driver;
 	public Logger logger;
 	public Properties properties;
 	
@@ -91,25 +91,31 @@ public class BaseClass {
 		return String.valueOf(number);
 	}
 	
-	public String captureScreenshot(String testName)
-	{
-		String timestamp =
-                new SimpleDateFormat("yyyyMMddhhmmss")
-                        .format(new Date());
-		
-		TakesScreenshot ts = (TakesScreenshot) driver;
-		
-		File sourceFile = ts.getScreenshotAs(OutputType.FILE);
-		
-		String filePath = System.getProperty("user.dir")  + "/screenshots/"
-                + testName + "_"
-                + timestamp + ".png";
-		
-		File destFile = new File(filePath);
-		
-		sourceFile.renameTo(destFile);
-		
-		return filePath;
+	public static String captureScreenshot(String testName)
+	        throws IOException {
+
+	    String timestamp =
+	            new SimpleDateFormat("yyyyMMddhhmmss")
+	                    .format(new Date());
+
+	    TakesScreenshot ts =
+	            (TakesScreenshot) driver;
+
+	    File sourceFile =
+	            ts.getScreenshotAs(OutputType.FILE);
+
+	    String targetFilePath =
+	            System.getProperty("user.dir")
+	                    + "\\screenshots\\"
+	                    + testName + "_"
+	                    + timestamp + ".png";
+
+	    File destFile =
+	            new File(targetFilePath);
+
+	    sourceFile.renameTo(destFile);
+
+	    return targetFilePath;
 	}
 
 }

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="GroupingSuite">
+
+    <listeners>
+
+        <listener class-name=
+        "com.kodnest.utilities.ExtentReportUtility"/>
+
+    </listeners>
+
+    <parameter name="browser"
+               value="chrome"/>
+
+    <test name="SanityTests">
+
+        <groups>
+
+            <run>
+
+                <include name="sanity"/>
+
+            </run>
+
+        </groups>
+
+        <classes>
+
+            <class name=
+            "com.kodnest.testCases.AccountRegistrationTest"/>
+
+            <class name=
+            "com.kodnest.testCases.LoginTest"/>
+
+            <class name=
+            "com.kodnest.testCases.LoginDataDrivenTest"/>
+
+        </classes>
+
+    </test>
+
+</suite>

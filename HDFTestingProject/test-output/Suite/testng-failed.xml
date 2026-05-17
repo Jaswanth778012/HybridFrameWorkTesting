@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]">
+  <listeners>
+    <listener class-name="com.kodnest.utilities.ExtentReportUtility"/>
+  </listeners>
+  <test thread-count="5" name="Test1(failed)">
+    <parameter name="browser" value="chrome"/>
+    <groups>
+      <run>
+        <include name="master"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.kodnest.testCases.LoginTest">
+        <methods>
+          <include name="quit"/>
+          <include name="verify_login"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.kodnest.testCases.LoginTest -->
+      <class name="com.kodnest.testCases.LoginDataDrivenTest">
+        <methods>
+          <include name="quit"/>
+          <include name="verify_login_ddt" invocation-numbers="1"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- com.kodnest.testCases.LoginDataDrivenTest -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+</suite> <!-- Failed suite [Suite] -->
