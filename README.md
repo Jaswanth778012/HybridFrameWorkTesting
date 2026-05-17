@@ -66,6 +66,7 @@ HDFTestingProject
 ├── src/test/resources
 │   ├── config.properties
 │   ├── log4j2.xml
+│   ├── groups.xml
 │   ├── testng.xml
 │   └── crossBrowser.xml
 │
@@ -189,6 +190,15 @@ Run:
 crossBrowser.xml
 ```
 
+---
+
+## Run Groups File
+
+Run:
+
+```text
+groups.xml
+```
 ---
 
 # 🧪 Test Scenarios Covered
